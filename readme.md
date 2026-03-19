@@ -89,7 +89,8 @@ python app.py
 
 📸 Screenshots
 
-(Add screenshots here)
+
+<img width="1345" height="647" alt="112" src="https://github.com/user-attachments/assets/5fd5b232-3e2e-44b7-9b41-8e33a9b643d0" />
 
 ---
 
